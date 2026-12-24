@@ -1,0 +1,3789 @@
+{
+  "meta": {
+    "title": "Backlink",
+    "updated": "2026-12-24",
+    "total": 206,
+    "fields": {
+      "name": "Directory name",
+      "domain": "Directory domain",
+      "url": "Public submit page (or homepage) URL",
+      "dr": "Ahrefs Domain Rating (third-party metric, read 2026-12-23). null = not available",
+      "semrush_as": "Semrush Authority Score, shown separately from DR. null = not available",
+      "monthly_visits": "Recorded monthly visits / third-party traffic estimate. Not search volume. null = not available",
+      "reputation": "Semrush Network Graph reputation label",
+      "requirements": "Submission requirements recorded in the ledger; ❓ 待核实 = not verified",
+      "registered": "Domain registration date (RDAP/WHOIS)"
+    },
+    "reputation_legend": {
+      "声誉良好": "🟢",
+      "正常": "🔵",
+      "中": "🟡",
+      "无数据": "⚪",
+      "可疑": "🟠",
+      "危险": "🔴"
+    },
+    "requirements_legend": {
+      "免费": "🆓 免费",
+      "需徽标": "🏷️ 需徽标",
+      "需邮件验证": "📧 需邮件验证",
+      "需付费": "💰 需付费",
+      "待核实": "❓ 待核实"
+    }
+  },
+  "directories": [
+    {
+      "name": "itch.io",
+      "domain": "itch.io",
+      "url": "https://itch.io/",
+      "dr": 92,
+      "semrush_as": 83,
+      "monthly_visits": 162370000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2011-10-27"
+    },
+    {
+      "name": "Product Hunt",
+      "domain": "producthunt.com",
+      "url": "https://www.producthunt.com/launch",
+      "dr": 92,
+      "semrush_as": null,
+      "monthly_visits": 11398345,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2003-03-04"
+    },
+    {
+      "name": "DEV Community",
+      "domain": "dev.to",
+      "url": "https://dev.to/",
+      "dr": 91,
+      "semrush_as": 70,
+      "monthly_visits": 10730000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2016-04-05"
+    },
+    {
+      "name": "Capterra",
+      "domain": "capterra.com",
+      "url": "https://www.g2.com/add_product_requests/new",
+      "dr": 91,
+      "semrush_as": null,
+      "monthly_visits": 1846557,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "1999-10-15"
+    },
+    {
+      "name": "Crunchbase",
+      "domain": "crunchbase.com",
+      "url": "https://www.crunchbase.com/",
+      "dr": 91,
+      "semrush_as": null,
+      "monthly_visits": 5610000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2007-05-17"
+    },
+    {
+      "name": "G2",
+      "domain": "g2.com",
+      "url": "https://www.g2.com/add_product_requests/new",
+      "dr": 91,
+      "semrush_as": null,
+      "monthly_visits": 2345339,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "1995-03-22"
+    },
+    {
+      "name": "Show HN (Hacker News)",
+      "domain": "news.ycombinator.com",
+      "url": "https://news.ycombinator.com/submit",
+      "dr": 91,
+      "semrush_as": null,
+      "monthly_visits": 51088204,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2005-03-20"
+    },
+    {
+      "name": "GeekWire Startup List",
+      "domain": "geekwire.com",
+      "url": "https://www.geekwire.com/submit-startup/",
+      "dr": 87,
+      "semrush_as": null,
+      "monthly_visits": 930163,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2001-08-08"
+    },
+    {
+      "name": "CrazyGames（开发者门户）",
+      "domain": "crazygames.com",
+      "url": "https://developer.crazygames.com/",
+      "dr": 84,
+      "semrush_as": 88,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2004-05-22"
+    },
+    {
+      "name": "F6S",
+      "domain": "f6s.com",
+      "url": "https://www.f6s.com/",
+      "dr": 84,
+      "semrush_as": null,
+      "monthly_visits": 2280000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2005-03-25"
+    },
+    {
+      "name": "Newgrounds",
+      "domain": "newgrounds.com",
+      "url": "https://www.newgrounds.com/",
+      "dr": 83,
+      "semrush_as": 69,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "1998-09-17"
+    },
+    {
+      "name": "AlternativeTo",
+      "domain": "alternativeto.net",
+      "url": "https://alternativeto.net/",
+      "dr": 83,
+      "semrush_as": null,
+      "monthly_visits": 2541781,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费",
+        "📧 需邮件验证"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2008-01-18"
+    },
+    {
+      "name": "SaaSHub",
+      "domain": "saashub.com",
+      "url": "https://www.saashub.com/services/submit",
+      "dr": 83,
+      "semrush_as": null,
+      "monthly_visits": 748842,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2009-11-25"
+    },
+    {
+      "name": "Indie Hackers",
+      "domain": "indiehackers.com",
+      "url": "https://www.indiehackers.com/",
+      "dr": 82,
+      "semrush_as": 47,
+      "monthly_visits": 548286,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2015-04-02"
+    },
+    {
+      "name": "PitchWall",
+      "domain": "pitchwall.co",
+      "url": "https://pitchwall.co/submit",
+      "dr": 81,
+      "semrush_as": 41,
+      "monthly_visits": 95618,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-01-29"
+    },
+    {
+      "name": "Poki（开发者门户）",
+      "domain": "poki.com",
+      "url": "https://developers.poki.com/",
+      "dr": 81,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2001-04-18"
+    },
+    {
+      "name": "GameMonetize",
+      "domain": "gamemonetize.com",
+      "url": "https://gamemonetize.com/",
+      "dr": 80,
+      "semrush_as": 32,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2019-07-13"
+    },
+    {
+      "name": "GameDistribution",
+      "domain": "gamedistribution.com",
+      "url": "https://www.gamedistribution.com/",
+      "dr": 79,
+      "semrush_as": 41,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2004-03-14"
+    },
+    {
+      "name": "Peerlist",
+      "domain": "peerlist.io",
+      "url": "https://peerlist.io/launchpad",
+      "dr": 78,
+      "semrush_as": null,
+      "monthly_visits": 367287,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2020-04-07"
+    },
+    {
+      "name": "StackShare",
+      "domain": "stackshare.io",
+      "url": "https://stackshare.io/",
+      "dr": 78,
+      "semrush_as": null,
+      "monthly_visits": 2350000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2014-02-01"
+    },
+    {
+      "name": "There's An AI For That",
+      "domain": "theresanaiforthat.com",
+      "url": "https://theresanaiforthat.com/submit",
+      "dr": 78,
+      "semrush_as": null,
+      "monthly_visits": 4832773,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2022-10-02"
+    },
+    {
+      "name": "BetaList",
+      "domain": "betalist.com",
+      "url": "https://betalist.com/submit",
+      "dr": 77,
+      "semrush_as": 42,
+      "monthly_visits": 234808,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "📧 需邮件验证",
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": true,
+      "registered": "2007-01-14"
+    },
+    {
+      "name": "Y8",
+      "domain": "y8.com",
+      "url": "https://www.y8.com/",
+      "dr": 76,
+      "semrush_as": 68,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "1997-09-02"
+    },
+    {
+      "name": "SaaSworthy",
+      "domain": "saasworthy.com",
+      "url": "https://www.saasworthy.com/",
+      "dr": 76,
+      "semrush_as": 45,
+      "monthly_visits": 1295000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2017-07-19"
+    },
+    {
+      "name": "Lobsters",
+      "domain": "lobste.rs",
+      "url": "https://lobste.rs/",
+      "dr": 76,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2011-12-13"
+    },
+    {
+      "name": "Starter Story",
+      "domain": "starterstory.com",
+      "url": "https://www.starterstory.com/share",
+      "dr": 76,
+      "semrush_as": null,
+      "monthly_visits": 946616,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2017-08-04"
+    },
+    {
+      "name": "Crozdesk",
+      "domain": "crozdesk.com",
+      "url": "https://vendor.revleads.com/user/signup",
+      "dr": 75,
+      "semrush_as": null,
+      "monthly_visits": 243800,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费",
+        "📧 需邮件验证"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2014-10-21"
+    },
+    {
+      "name": "Futurepedia",
+      "domain": "futurepedia.io",
+      "url": "https://www.futurepedia.io/",
+      "dr": 74,
+      "semrush_as": 42,
+      "monthly_visits": 533510,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2022-11-04"
+    },
+    {
+      "name": "Toolify",
+      "domain": "toolify.ai",
+      "url": "https://toolify.ai/zh/submit",
+      "dr": 73,
+      "semrush_as": null,
+      "monthly_visits": 1230000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2023-01-19"
+    },
+    {
+      "name": "ecomm.design",
+      "domain": "ecomm.design",
+      "url": "https://ecomm.design/submit/",
+      "dr": 72,
+      "semrush_as": 38,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2016-03-08"
+    },
+    {
+      "name": "DesignNominees",
+      "domain": "designnominees.com",
+      "url": "https://www.designnominees.com/site-submission",
+      "dr": 72,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2016-04-22"
+    },
+    {
+      "name": "LinkCentre",
+      "domain": "linkcentre.com",
+      "url": "https://www.linkcentre.com/addurl/",
+      "dr": 71,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "1996-08-06"
+    },
+    {
+      "name": "Slant.co",
+      "domain": "slant.co",
+      "url": "https://www.slant.co/",
+      "dr": 70,
+      "semrush_as": 25,
+      "monthly_visits": 40370,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2010-07-24"
+    },
+    {
+      "name": "FutureTools",
+      "domain": "futuretools.io",
+      "url": "https://futuretools.io/submit-a-tool",
+      "dr": 70,
+      "semrush_as": null,
+      "monthly_visits": 217301,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2022-12-13"
+    },
+    {
+      "name": "Sidebar.io",
+      "domain": "sidebar.io",
+      "url": "https://sidebar.io/submit",
+      "dr": 69,
+      "semrush_as": 34,
+      "monthly_visits": 11462,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2012-10-08"
+    },
+    {
+      "name": "Startup Stash",
+      "domain": "startupstash.com",
+      "url": "https://startupstash.com/get-listed/",
+      "dr": 67,
+      "semrush_as": null,
+      "monthly_visits": 86020,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2014-09-04"
+    },
+    {
+      "name": "UK Listings",
+      "domain": "uklistings.org",
+      "url": "https://uklistings.org/",
+      "dr": 65,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2013-03-25"
+    },
+    {
+      "name": "Quote Catalog",
+      "domain": "quotecatalog.com",
+      "url": "https://www.quotecatalog.com/",
+      "dr": 64,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2009-01-09"
+    },
+    {
+      "name": "SiteLike",
+      "domain": "sitelike.org",
+      "url": "https://www.sitelike.org/add-site",
+      "dr": 64,
+      "semrush_as": null,
+      "monthly_visits": 814830,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2020-04-02"
+    },
+    {
+      "name": "CSS Light",
+      "domain": "csslight.com",
+      "url": "https://www.csslight.com/submitsite",
+      "dr": 63,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2012-06-15"
+    },
+    {
+      "name": "Startup Ranking",
+      "domain": "startupranking.com",
+      "url": "https://www.startupranking.com/",
+      "dr": 62,
+      "semrush_as": null,
+      "monthly_visits": 125070,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2008-06-07"
+    },
+    {
+      "name": "Smart Business Directory",
+      "domain": "smartbusinessdirectory.co.uk",
+      "url": "https://smartbusinessdirectory.co.uk/",
+      "dr": 61,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2011-09-21"
+    },
+    {
+      "name": "AI Tools Directory",
+      "domain": "aitoolsdirectory.com",
+      "url": "https://aitoolsdirectory.com/submit-tool",
+      "dr": 53,
+      "semrush_as": null,
+      "monthly_visits": 130000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2022-10-02"
+    },
+    {
+      "name": "App Rater",
+      "domain": "apprater.net",
+      "url": "https://apprater.net/#submit",
+      "dr": 52,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2011-01-02"
+    },
+    {
+      "name": "Startup Buffer",
+      "domain": "startupbuffer.com",
+      "url": "https://startupbuffer.com/site/submit",
+      "dr": 49,
+      "semrush_as": 25,
+      "monthly_visits": 22500,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2014-01-16"
+    },
+    {
+      "name": "PromoteProject",
+      "domain": "promoteproject.com",
+      "url": "https://www.promoteproject.com/submit-startup",
+      "dr": 49,
+      "semrush_as": null,
+      "monthly_visits": 34303,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "📧 需邮件验证",
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2016-04-27"
+    },
+    {
+      "name": "Insidr.ai",
+      "domain": "insidr.ai",
+      "url": "https://www.insidr.ai/submit-tools/",
+      "dr": 48,
+      "semrush_as": null,
+      "monthly_visits": 150000,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-01-28"
+    },
+    {
+      "name": "NoDesign.dev",
+      "domain": "nodesign.dev",
+      "url": "https://nodesign.dev/",
+      "dr": 42,
+      "semrush_as": 16,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2022-06-30"
+    },
+    {
+      "name": "10words",
+      "domain": "10words.io",
+      "url": "https://portal.10words.io/auth/register",
+      "dr": 31,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2018-03-24"
+    },
+    {
+      "name": "ListedIn",
+      "domain": "listedin.co.uk",
+      "url": "https://listedin.co.uk/",
+      "dr": 30,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2011-07-17"
+    },
+    {
+      "name": "UKListingz",
+      "domain": "uklistingz.co.uk",
+      "url": "https://uklistingz.co.uk/",
+      "dr": 1.9,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "声誉良好",
+      "reputation_icon": "🟢",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2013-05-20"
+    },
+    {
+      "name": "VentureBeat",
+      "domain": "venturebeat.com",
+      "url": "https://venturebeat.com/",
+      "dr": 91,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2005-03-14"
+    },
+    {
+      "name": "ToolPilot",
+      "domain": "toolpilot.ai",
+      "url": "https://www.toolpilot.ai/pages/submit-your-ai-tool",
+      "dr": 80,
+      "semrush_as": 37,
+      "monthly_visits": 59105,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-06-04"
+    },
+    {
+      "name": "GamePix（合作伙伴）",
+      "domain": "gamepix.com",
+      "url": "https://partners.gamepix.com/",
+      "dr": 76,
+      "semrush_as": 45,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "1999-02-15"
+    },
+    {
+      "name": "CSS Winner",
+      "domain": "csswinner.com",
+      "url": "https://www.csswinner.com/submitsite",
+      "dr": 75,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2010-09-09"
+    },
+    {
+      "name": "Land-book",
+      "domain": "land-book.com",
+      "url": "https://land-book.com/submit-template",
+      "dr": 73,
+      "semrush_as": null,
+      "monthly_visits": 850880,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2012-09-26"
+    },
+    {
+      "name": "SideProjectors",
+      "domain": "sideprojectors.com",
+      "url": "https://www.sideprojectors.com/",
+      "dr": 72,
+      "semrush_as": 36,
+      "monthly_visits": 153972,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2012-11-14"
+    },
+    {
+      "name": "DevHunt",
+      "domain": "devhunt.org",
+      "url": "https://devhunt.org/account/tools/new",
+      "dr": 72,
+      "semrush_as": null,
+      "monthly_visits": 145217,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-05-21"
+    },
+    {
+      "name": "Designer News",
+      "domain": "designernews.co",
+      "url": "https://designernews.co/submit",
+      "dr": 69,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2015-01-28"
+    },
+    {
+      "name": "Business Directory UK",
+      "domain": "business-directory.org.uk",
+      "url": "https://www.business-directory.org.uk/",
+      "dr": 65,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2012-09-24"
+    },
+    {
+      "name": "Microlaunch",
+      "domain": "microlaunch.net",
+      "url": "https://microlaunch.net/submit",
+      "dr": 65,
+      "semrush_as": null,
+      "monthly_visits": 56002,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2024-01-04"
+    },
+    {
+      "name": "Startup Inspire",
+      "domain": "startupinspire.com",
+      "url": "https://www.startupinspire.com/pricing",
+      "dr": 62,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "🆓 免费",
+        "📧 需邮件验证"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2015-09-28"
+    },
+    {
+      "name": "Launching Next",
+      "domain": "launchingnext.com",
+      "url": "https://www.launchingnext.com/submit/",
+      "dr": 59,
+      "semrush_as": null,
+      "monthly_visits": 30158,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2012-11-04"
+    },
+    {
+      "name": "Creati.ai",
+      "domain": "creati.ai",
+      "url": "https://creati.ai/submit-ai/submit-your-ai/",
+      "dr": 52,
+      "semrush_as": null,
+      "monthly_visits": 141350,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2023-04-26"
+    },
+    {
+      "name": "ForPressRelease",
+      "domain": "forpressrelease.com",
+      "url": "https://forpressrelease.com/post-news",
+      "dr": 52,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2010-05-15"
+    },
+    {
+      "name": "True Business Directory",
+      "domain": "truebusinessdirectory.co.uk",
+      "url": "https://truebusinessdirectory.co.uk/",
+      "dr": 42,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2015-02-13"
+    },
+    {
+      "name": "苏米客 XMSUMI",
+      "domain": "xmsumi.com",
+      "url": "https://www.xmsumi.com/",
+      "dr": 39,
+      "semrush_as": 19,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "📧 需邮件验证",
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2010-12-04"
+    },
+    {
+      "name": "AI Valley",
+      "domain": "aivalley.ai",
+      "url": "https://aivalley.ai/submit-tool/",
+      "dr": 38,
+      "semrush_as": 31,
+      "monthly_visits": 87185,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-04-18"
+    },
+    {
+      "name": "Toolio",
+      "domain": "toolio.ai",
+      "url": "https://toolio.ai/submit",
+      "dr": 35,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2023-03-28"
+    },
+    {
+      "name": "Startups Anonymous",
+      "domain": "startupsanonymous.com",
+      "url": "https://startupsanonymous.com/",
+      "dr": 34,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2012-09-26"
+    },
+    {
+      "name": "ToolScout.ai",
+      "domain": "toolscout.ai",
+      "url": "https://toolscout.ai/submit",
+      "dr": 33,
+      "semrush_as": 22,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-01-28"
+    },
+    {
+      "name": "Pick Up Artist Forum",
+      "domain": "pick-up-artist-forum.com",
+      "url": "https://pick-up-artist-forum.com/",
+      "dr": 22,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2006-03-05"
+    },
+    {
+      "name": "Date Ideas",
+      "domain": "date-ideas.com",
+      "url": "https://date-ideas.com/",
+      "dr": 5,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2003-07-16"
+    },
+    {
+      "name": "Browser Games Directory",
+      "domain": "browsergames.directory",
+      "url": "https://www.browsergames.directory/get-your-game-listed/",
+      "dr": 1.5,
+      "semrush_as": 8,
+      "monthly_visits": null,
+      "reputation": "正常",
+      "reputation_icon": "🔵",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2014-02-26"
+    },
+    {
+      "name": "Dang.ai",
+      "domain": "dang.ai",
+      "url": "https://dang.ai/submit",
+      "dr": 83,
+      "semrush_as": null,
+      "monthly_visits": 804644,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-02-16"
+    },
+    {
+      "name": "TopAI.tools",
+      "domain": "topai.tools",
+      "url": "https://topai.tools/submit",
+      "dr": 69,
+      "semrush_as": null,
+      "monthly_visits": 385120,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2023-01-25"
+    },
+    {
+      "name": "New Directory",
+      "domain": "newdirectory.org",
+      "url": "https://newdirectory.org/",
+      "dr": 43,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-03-13"
+    },
+    {
+      "name": "HuntScreens",
+      "domain": "huntscreens.com",
+      "url": "https://huntscreens.com/submit",
+      "dr": 39,
+      "semrush_as": null,
+      "monthly_visits": 52090,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-10-22"
+    },
+    {
+      "name": "有趣网址之家 youquhome.com",
+      "domain": "youquhome.com",
+      "url": "https://youquhome.com/",
+      "dr": 38,
+      "semrush_as": 21,
+      "monthly_visits": null,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2010-01-19"
+    },
+    {
+      "name": "The Hack Stack",
+      "domain": "thehackstack.com",
+      "url": "https://thehackstack.com/add-product",
+      "dr": 29,
+      "semrush_as": null,
+      "monthly_visits": 5000,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2020-09-12"
+    },
+    {
+      "name": "Business Directory List UK",
+      "domain": "businessdirectorylist.co.uk",
+      "url": "https://businessdirectorylist.co.uk/",
+      "dr": 27,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2019-11-11"
+    },
+    {
+      "name": "Rank Directory Site",
+      "domain": "rankdirectorysite.com",
+      "url": "https://rankdirectorysite.com/",
+      "dr": 15,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-02-06"
+    },
+    {
+      "name": "Directory Cell",
+      "domain": "directorycell.com",
+      "url": "https://directorycell.com/",
+      "dr": 13,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-02-06"
+    },
+    {
+      "name": "SEO Directory Site",
+      "domain": "seodirectorysite.com",
+      "url": "https://seodirectorysite.com/",
+      "dr": 13,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "中",
+      "reputation_icon": "🟡",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-02-06"
+    },
+    {
+      "name": "GameHavn",
+      "domain": "gamehavn.com",
+      "url": "https://gamehavn.com/submit-game",
+      "dr": 7,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "无数据",
+      "reputation_icon": "⚪",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-11-04"
+    },
+    {
+      "name": "ToolMarina",
+      "domain": "toolmarina.com",
+      "url": "https://toolmarina.com/submit",
+      "dr": 0.1,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "无数据",
+      "reputation_icon": "⚪",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-11-22"
+    },
+    {
+      "name": "Fazier",
+      "domain": "fazier.com",
+      "url": "https://fazier.com/submit",
+      "dr": 86,
+      "semrush_as": null,
+      "monthly_visits": 108447,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2020-09-20"
+    },
+    {
+      "name": "Alternative.me",
+      "domain": "alternative.me",
+      "url": "https://alternative.me/how-to/submit-software/",
+      "dr": 78,
+      "semrush_as": 53,
+      "monthly_visits": 745857,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2008-07-09"
+    },
+    {
+      "name": "StartupBase",
+      "domain": "startupbase.io",
+      "url": "https://startupbase.io/",
+      "dr": 77,
+      "semrush_as": 29,
+      "monthly_visits": 48036,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2016-02-12"
+    },
+    {
+      "name": "Neeed Directory",
+      "domain": "neeed.directory",
+      "url": "https://neeed.directory/submit",
+      "dr": 77,
+      "semrush_as": null,
+      "monthly_visits": 16221,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-10-03"
+    },
+    {
+      "name": "Playgama",
+      "domain": "playgama.com",
+      "url": "https://playgama.com/developers",
+      "dr": 76,
+      "semrush_as": 50,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-05-15"
+    },
+    {
+      "name": "AI Agents Directory",
+      "domain": "aiagentsdirectory.com",
+      "url": "https://aiagentsdirectory.com/submit-agent",
+      "dr": 76,
+      "semrush_as": 35,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-06-24"
+    },
+    {
+      "name": "OpenHunts",
+      "domain": "openhunts.com",
+      "url": "https://openhunts.com/",
+      "dr": 76,
+      "semrush_as": 32,
+      "monthly_visits": 60288,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-06-16"
+    },
+    {
+      "name": "MossAI",
+      "domain": "mossai.org",
+      "url": "https://mossai.org/submit",
+      "dr": 76,
+      "semrush_as": 16,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "📧 需邮件验证",
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2025-02-21"
+    },
+    {
+      "name": "Good AI Tools",
+      "domain": "goodaitools.com",
+      "url": "https://goodaitools.com/submit",
+      "dr": 76,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-04-30"
+    },
+    {
+      "name": "LaunchIgniter",
+      "domain": "launchigniter.com",
+      "url": "https://launchigniter.com/submit",
+      "dr": 76,
+      "semrush_as": null,
+      "monthly_visits": 18158,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-10-10"
+    },
+    {
+      "name": "Dofollow.Tools",
+      "domain": "dofollow.tools",
+      "url": "https://dofollow.tools/pricing",
+      "dr": 75,
+      "semrush_as": 33,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-10-10"
+    },
+    {
+      "name": "MCP.so",
+      "domain": "mcp.so",
+      "url": "https://mcp.so/submit",
+      "dr": 74,
+      "semrush_as": 37,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-12-03"
+    },
+    {
+      "name": "TrustMRR",
+      "domain": "trustmrr.com",
+      "url": "https://trustmrr.com/",
+      "dr": 74,
+      "semrush_as": 33,
+      "monthly_visits": 941197,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "📧 需邮件验证",
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2025-10-30"
+    },
+    {
+      "name": "Launchpadly",
+      "domain": "launchpadly.co",
+      "url": "https://launchpadly.co/submit",
+      "dr": 74,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-06-03"
+    },
+    {
+      "name": "Huzzler",
+      "domain": "huzzler.so",
+      "url": "https://huzzler.so/",
+      "dr": 73,
+      "semrush_as": 21,
+      "monthly_visits": 17516,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-01-27"
+    },
+    {
+      "name": "ShowMySites",
+      "domain": "showmysites.com",
+      "url": "https://www.showmysites.com/submit/",
+      "dr": 73,
+      "semrush_as": null,
+      "monthly_visits": 0,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-07-24"
+    },
+    {
+      "name": "SaaSFame",
+      "domain": "saasfame.com",
+      "url": "https://saasfame.com/submit",
+      "dr": 72,
+      "semrush_as": 22,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-09-10"
+    },
+    {
+      "name": "NewTool",
+      "domain": "newtool.site",
+      "url": "https://newtool.site/",
+      "dr": 72,
+      "semrush_as": 16,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-01-24"
+    },
+    {
+      "name": "Yo.directory",
+      "domain": "yo.directory",
+      "url": "https://yo.directory/pricing",
+      "dr": 72,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-02-27"
+    },
+    {
+      "name": "Tiny Startups",
+      "domain": "tinystartups.com",
+      "url": "https://www.tinystartups.com/",
+      "dr": 71,
+      "semrush_as": 29,
+      "monthly_visits": 30089,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2008-11-09"
+    },
+    {
+      "name": "DailyPings",
+      "domain": "dailypings.com",
+      "url": "https://dailypings.com/submit",
+      "dr": 71,
+      "semrush_as": null,
+      "monthly_visits": 112,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-11-30"
+    },
+    {
+      "name": "Launchtory",
+      "domain": "launchtory.com",
+      "url": "https://launchtory.com/projects/new",
+      "dr": 71,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-10-12"
+    },
+    {
+      "name": "Open Launch",
+      "domain": "open-launch.com",
+      "url": "https://open-launch.com/projects/submit",
+      "dr": 71,
+      "semrush_as": null,
+      "monthly_visits": 4681,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-04-26"
+    },
+    {
+      "name": "Altern",
+      "domain": "altern.ai",
+      "url": "https://altern.ai/",
+      "dr": 69,
+      "semrush_as": 26,
+      "monthly_visits": 6668,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-05-20"
+    },
+    {
+      "name": "AIDirs.org",
+      "domain": "aidirs.org",
+      "url": "https://aidirs.org/",
+      "dr": 69,
+      "semrush_as": 25,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-01-06"
+    },
+    {
+      "name": "SaaSLineup",
+      "domain": "saaslineup.com",
+      "url": "https://saaslineup.com/submit/?tier=free",
+      "dr": 69,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-07-30"
+    },
+    {
+      "name": "IndieHunt",
+      "domain": "indiehunt.io",
+      "url": "https://indiehunt.io/",
+      "dr": 67,
+      "semrush_as": 25,
+      "monthly_visits": 13880,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-12-14"
+    },
+    {
+      "name": "AI Tool Seekers",
+      "domain": "aitoolseekers.com",
+      "url": "https://aitoolseekers.com/submit",
+      "dr": 66,
+      "semrush_as": 20,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-04-07"
+    },
+    {
+      "name": "launched.tools",
+      "domain": "launched.tools",
+      "url": "https://launched.tools/submit",
+      "dr": 66,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-07-08"
+    },
+    {
+      "name": "AIToolFame",
+      "domain": "aitoolfame.com",
+      "url": "https://aitoolfame.com/submit",
+      "dr": 61,
+      "semrush_as": 14,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-10-01"
+    },
+    {
+      "name": "AI Finder Plus",
+      "domain": "aifinderplus.com",
+      "url": "https://aifinderplus.com/submit",
+      "dr": 60,
+      "semrush_as": 20,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-11-07"
+    },
+    {
+      "name": "FindAIForMe",
+      "domain": "findaifor.me",
+      "url": "https://findaifor.me/",
+      "dr": 54,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-24"
+    },
+    {
+      "name": "BizMaker",
+      "domain": "bizmaker.org",
+      "url": "https://www.bizmaker.org/join",
+      "dr": 53,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2021-01-18"
+    },
+    {
+      "name": "BacklinkDirs (own listing)",
+      "domain": "backlinkdirs.com",
+      "url": "https://backlinkdirs.com/pricing",
+      "dr": 52,
+      "semrush_as": 13,
+      "monthly_visits": 3913,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-02-19"
+    },
+    {
+      "name": "SiftFox",
+      "domain": "siftfox.com",
+      "url": "https://siftfox.com/submit",
+      "dr": 52,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "📧 需邮件验证",
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2026-08-23"
+    },
+    {
+      "name": "Claude AI Directory Launches",
+      "domain": "claudeai.directory",
+      "url": "https://www.claudeai.directory/launches/submit",
+      "dr": 51,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-11-18"
+    },
+    {
+      "name": "NewName.ai",
+      "domain": "newname.ai",
+      "url": "https://newname.ai/",
+      "dr": 50,
+      "semrush_as": 20,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2026-04-09"
+    },
+    {
+      "name": "LaunchFree",
+      "domain": "launchfree.io",
+      "url": "https://launchfree.io/submit.html",
+      "dr": 50,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-05-06"
+    },
+    {
+      "name": "IndieAI Directory",
+      "domain": "indieai.directory",
+      "url": "https://indieai.directory/submit/",
+      "dr": 49,
+      "semrush_as": 23,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-01-30"
+    },
+    {
+      "name": "ShipOrSleep",
+      "domain": "shiporsleep.com",
+      "url": "https://shiporsleep.com/register",
+      "dr": 49,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-06-01"
+    },
+    {
+      "name": "Micro SaaS Examples",
+      "domain": "microsaasexamples.com",
+      "url": "https://www.microsaasexamples.com/submit",
+      "dr": 48,
+      "semrush_as": 28,
+      "monthly_visits": 65781,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-04-21"
+    },
+    {
+      "name": "Awesome Indie",
+      "domain": "awesomeindie.com",
+      "url": "https://awesomeindie.com/submit",
+      "dr": 46,
+      "semrush_as": null,
+      "monthly_visits": 21781,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2020-09-04"
+    },
+    {
+      "name": "SkillsLLM",
+      "domain": "skillsllm.com",
+      "url": "https://skillsllm.com/submit",
+      "dr": 45,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-12-24"
+    },
+    {
+      "name": "TopAIHubs",
+      "domain": "topaihubs.com",
+      "url": "https://topaihubs.com/submit",
+      "dr": 43,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-03-12"
+    },
+    {
+      "name": "Foundr.ai",
+      "domain": "foundr.ai",
+      "url": "https://foundr.ai/submit",
+      "dr": 41,
+      "semrush_as": 26,
+      "monthly_visits": 5590,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-03-23"
+    },
+    {
+      "name": "IndieHub",
+      "domain": "indiehub.best",
+      "url": "https://indiehub.best/submit",
+      "dr": 40,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-12-15"
+    },
+    {
+      "name": "Utilo",
+      "domain": "utilo.io",
+      "url": "https://utilo.io/submit",
+      "dr": 40,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-09-10"
+    },
+    {
+      "name": "everydev.ai",
+      "domain": "everydev.ai",
+      "url": "https://www.everydev.ai/create/tool",
+      "dr": 36,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-02-15"
+    },
+    {
+      "name": "AZN8",
+      "domain": "azn8.com",
+      "url": "https://azn8.com/submit",
+      "dr": 33,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-09-18"
+    },
+    {
+      "name": "600.tools",
+      "domain": "600.tools",
+      "url": "https://600.tools/submit",
+      "dr": 33,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-04-02"
+    },
+    {
+      "name": "VibeCafé",
+      "domain": "vibecafe.ai",
+      "url": "https://vibecafe.ai/",
+      "dr": 32,
+      "semrush_as": 16,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-08-11"
+    },
+    {
+      "name": "Artiverse AI Tools Directory",
+      "domain": "artiverse.app",
+      "url": "https://artiverse.app/submit",
+      "dr": 32,
+      "semrush_as": 5,
+      "monthly_visits": 2143,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2024-01-12"
+    },
+    {
+      "name": "UtilPortal",
+      "domain": "utilportal.com",
+      "url": "https://utilportal.com/submit",
+      "dr": 31,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🏷️ 需徽标",
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2024-11-19"
+    },
+    {
+      "name": "1ai.tools",
+      "domain": "1ai.tools",
+      "url": "https://www.1ai.tools/",
+      "dr": 27,
+      "semrush_as": 13,
+      "monthly_visits": 204,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-22"
+    },
+    {
+      "name": "GptDemo",
+      "domain": "gptdemo.net",
+      "url": "https://www.gptdemo.net/gpt/add-tool?lg=en",
+      "dr": 26,
+      "semrush_as": 20,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2023-03-09"
+    },
+    {
+      "name": "VibeGamer",
+      "domain": "vibegamer.io",
+      "url": "https://vibegamer.io/",
+      "dr": 26,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-30"
+    },
+    {
+      "name": "Stactora",
+      "domain": "stactora.com",
+      "url": "https://stactora.com/submit",
+      "dr": 26,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-08-31"
+    },
+    {
+      "name": "Toolscase",
+      "domain": "toolscase.com",
+      "url": "https://toolscase.com/submit-tool",
+      "dr": 26,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-10-14"
+    },
+    {
+      "name": "ProductCool",
+      "domain": "productcool.com",
+      "url": "https://www.productcool.com/submit",
+      "dr": 23,
+      "semrush_as": 16,
+      "monthly_visits": 5290,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-03-14"
+    },
+    {
+      "name": "toolin.ai",
+      "domain": "toolin.ai",
+      "url": "https://toolin.ai/en/submit",
+      "dr": 17,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-09-20"
+    },
+    {
+      "name": "AICatalog",
+      "domain": "aicatalog.com.ua",
+      "url": "https://aicatalog.com.ua/submit",
+      "dr": 15,
+      "semrush_as": 8,
+      "monthly_visits": 4333,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-06-03"
+    },
+    {
+      "name": "AgentLaunch",
+      "domain": "agentlaunch.tools",
+      "url": "https://agentlaunch.tools/",
+      "dr": 13,
+      "semrush_as": 8,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-06-08"
+    },
+    {
+      "name": "Playground Arcade",
+      "domain": "playgroundarcade.com",
+      "url": "https://playgroundarcade.com/",
+      "dr": 12,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-09-28"
+    },
+    {
+      "name": "KanonAgent",
+      "domain": "kanonagent.com",
+      "url": "https://kanonagent.com/",
+      "dr": 9,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-07-27"
+    },
+    {
+      "name": "OpenAgentSkill",
+      "domain": "openagentskill.com",
+      "url": "https://openagentskill.com/",
+      "dr": 6,
+      "semrush_as": 11,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-02-19"
+    },
+    {
+      "name": "中国独立开发者项目列表",
+      "domain": "indiecn.wangxuan.me",
+      "url": "https://indiecn.wangxuan.me/",
+      "dr": 4.5,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2014-11-04"
+    },
+    {
+      "name": "SiteWiki",
+      "domain": "sitewiki.org",
+      "url": "https://sitewiki.org/en/submit/",
+      "dr": 2.6,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2026-10-22"
+    },
+    {
+      "name": "One9Founders",
+      "domain": "one9founders.com",
+      "url": "https://www.one9founders.com/submit",
+      "dr": 1.7,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费",
+        "📧 需邮件验证"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2025-09-30"
+    },
+    {
+      "name": "ThisTool",
+      "domain": "thistool.com",
+      "url": "https://thistool.com/submit",
+      "dr": 1.5,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-07-04"
+    },
+    {
+      "name": "FlowCay",
+      "domain": "flowcay.com",
+      "url": "https://flowcay.com/",
+      "dr": 1.1,
+      "semrush_as": 6,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-07-11"
+    },
+    {
+      "name": "Agathox",
+      "domain": "agathox.com",
+      "url": "https://agathox.com/submit",
+      "dr": 0.8,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "可疑",
+      "reputation_icon": "🟠",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-29"
+    },
+    {
+      "name": "Twelve Tools",
+      "domain": "twelve.tools",
+      "url": "https://twelve.tools/submit-your-tool",
+      "dr": 86,
+      "semrush_as": null,
+      "monthly_visits": 124126,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-01-09"
+    },
+    {
+      "name": "Turbo0",
+      "domain": "turbo0.com",
+      "url": "https://turbo0.com/submit",
+      "dr": 82,
+      "semrush_as": null,
+      "monthly_visits": 108,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-11-22"
+    },
+    {
+      "name": "PeerPush",
+      "domain": "peerpush.com",
+      "url": "https://peerpush.com/submit",
+      "dr": 79,
+      "semrush_as": null,
+      "monthly_visits": 212293,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2007-05-15"
+    },
+    {
+      "name": "Uneed",
+      "domain": "uneed.best",
+      "url": "https://www.uneed.best/submit-a-tool",
+      "dr": 77,
+      "semrush_as": null,
+      "monthly_visits": 171334,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2020-04-24"
+    },
+    {
+      "name": "ToolFame",
+      "domain": "toolfame.com",
+      "url": "https://toolfame.com/submit",
+      "dr": 76,
+      "semrush_as": 25,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-08-21"
+    },
+    {
+      "name": "TinyLaunch",
+      "domain": "tinylaunch.com",
+      "url": "https://www.tinylaunch.com/dashboard/startups/new",
+      "dr": 75,
+      "semrush_as": null,
+      "monthly_visits": 87838,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2019-08-04"
+    },
+    {
+      "name": "Startup Fast",
+      "domain": "startupfa.st",
+      "url": "https://www.startupfa.st/",
+      "dr": 74,
+      "semrush_as": 26,
+      "monthly_visits": 284,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-01-15"
+    },
+    {
+      "name": "First Look",
+      "domain": "firstlook.tools",
+      "url": "https://firstlook.tools/submit",
+      "dr": 72,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-12-31"
+    },
+    {
+      "name": "NavFolders",
+      "domain": "navfolders.com",
+      "url": "https://navfolders.com/submit",
+      "dr": 68,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-11-10"
+    },
+    {
+      "name": "What Launched",
+      "domain": "whatlaunched.today",
+      "url": "https://whatlaunched.today/dashboard/submit",
+      "dr": 67,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-07-27"
+    },
+    {
+      "name": "EarlyHunt",
+      "domain": "earlyhunt.com",
+      "url": "https://earlyhunt.com/",
+      "dr": 66,
+      "semrush_as": 21,
+      "monthly_visits": 14890,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-12-23"
+    },
+    {
+      "name": "Aidirs",
+      "domain": "aidirs.best",
+      "url": "https://aidirs.best/submit",
+      "dr": 64,
+      "semrush_as": 6,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2025-02-08"
+    },
+    {
+      "name": "Tap4 AI",
+      "domain": "tap4.ai",
+      "url": "https://tap4.ai/submit/",
+      "dr": 62,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2024-05-11"
+    },
+    {
+      "name": "DokeyAI",
+      "domain": "dokeyai.com",
+      "url": "https://dokeyai.com/submit",
+      "dr": 61,
+      "semrush_as": null,
+      "monthly_visits": 3900,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-04-23"
+    },
+    {
+      "name": "Firsto",
+      "domain": "firsto.co",
+      "url": "https://firsto.co/projects/submit",
+      "dr": 58,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-05-13"
+    },
+    {
+      "name": "AI With Me",
+      "domain": "aiwith.me",
+      "url": "https://aiwith.me/submit",
+      "dr": 57,
+      "semrush_as": 29,
+      "monthly_visits": 4833,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2024-04-15"
+    },
+    {
+      "name": "AgentWork.Tools",
+      "domain": "agentwork.tools",
+      "url": "https://agentwork.tools/submit",
+      "dr": 57,
+      "semrush_as": 23,
+      "monthly_visits": 3613,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-02-08"
+    },
+    {
+      "name": "RealRank",
+      "domain": "realrank.lol",
+      "url": "https://www.realrank.lol/submit",
+      "dr": 57,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-08-25"
+    },
+    {
+      "name": "Aitoolnet",
+      "domain": "aitoolnet.com",
+      "url": "https://www.aitoolnet.com/submit",
+      "dr": 56,
+      "semrush_as": 26,
+      "monthly_visits": 62000,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2023-03-01"
+    },
+    {
+      "name": "AIToolHunt",
+      "domain": "aitoolhunt.co",
+      "url": "https://aitoolhunt.co/submit",
+      "dr": 51,
+      "semrush_as": 20,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-01-11"
+    },
+    {
+      "name": "SwipeToLaunch",
+      "domain": "swipetolaunch.com",
+      "url": "https://swipetolaunch.com/submit",
+      "dr": 51,
+      "semrush_as": 5,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-09-14"
+    },
+    {
+      "name": "Next Launch",
+      "domain": "nextlaunch.io",
+      "url": "https://nextlaunch.io/projects/submit",
+      "dr": 51,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-10-12"
+    },
+    {
+      "name": "AiHubs",
+      "domain": "aihubs.ai",
+      "url": "https://aihubs.ai/submit",
+      "dr": 50,
+      "semrush_as": 23,
+      "monthly_visits": 2608,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-12-16"
+    },
+    {
+      "name": "ProductsFarm",
+      "domain": "productsfarm.com",
+      "url": "https://productsfarm.com/submit",
+      "dr": 49,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-30"
+    },
+    {
+      "name": "InventList",
+      "domain": "inventlist.com",
+      "url": "https://inventlist.com/submit",
+      "dr": 43,
+      "semrush_as": null,
+      "monthly_visits": 200,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2022-10-21"
+    },
+    {
+      "name": "Foundplay",
+      "domain": "foundplay.io",
+      "url": "https://foundplay.io/for-developers",
+      "dr": 42,
+      "semrush_as": 11,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-04"
+    },
+    {
+      "name": "ListPitch",
+      "domain": "listpitch.com",
+      "url": "https://listpitch.com/submit",
+      "dr": 32,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-04-22"
+    },
+    {
+      "name": "AI Website Directory",
+      "domain": "aiwebsitedirectory.com",
+      "url": "https://aiwebsitedirectory.com/",
+      "dr": 31,
+      "semrush_as": 3,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "🏷️ 需徽标"
+      ],
+      "free": true,
+      "badge_required": true,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-01-06"
+    },
+    {
+      "name": "Free AI Tool",
+      "domain": "freeaitool.ai",
+      "url": "https://freeaitool.ai/submit",
+      "dr": 30,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2024-08-10"
+    },
+    {
+      "name": "AI 智域导航（Lewz）",
+      "domain": "lewz.cn",
+      "url": "https://lewz.cn/",
+      "dr": 25,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2021-09-02"
+    },
+    {
+      "name": "PromoteIndex",
+      "domain": "promoteindex.com",
+      "url": "https://promoteindex.com/submit",
+      "dr": 24,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-14"
+    },
+    {
+      "name": "AiAgents.Directory",
+      "domain": "aiagents.directory",
+      "url": "https://aiagents.directory/",
+      "dr": 14,
+      "semrush_as": 9,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-12-30"
+    },
+    {
+      "name": "Agent Skills（agentskills.me）",
+      "domain": "agentskills.me",
+      "url": "https://agentskills.me/submit",
+      "dr": 12,
+      "semrush_as": 10,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-12-31"
+    },
+    {
+      "name": "Web Apps Directory",
+      "domain": "webapps.directory",
+      "url": "https://webapps.directory/submit",
+      "dr": 12,
+      "semrush_as": 7,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-08-04"
+    },
+    {
+      "name": "AiToolHub",
+      "domain": "aitoolhub.net",
+      "url": "https://www.aitoolhub.net/gpt/add-tool?lg=en",
+      "dr": 11,
+      "semrush_as": 3,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "💰 需付费"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": true,
+      "registered": "2023-04-01"
+    },
+    {
+      "name": "AI Finderz",
+      "domain": "aifinderz.com",
+      "url": "https://aifinderz.com/submit-ai-tool/",
+      "dr": 9,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-09-02"
+    },
+    {
+      "name": "Finder Launch",
+      "domain": "finderlaunch.com",
+      "url": "https://finderlaunch.com/submit",
+      "dr": 8,
+      "semrush_as": 11,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费",
+        "📧 需邮件验证"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": true,
+      "paid": false,
+      "registered": "2025-11-16"
+    },
+    {
+      "name": "AgentScout",
+      "domain": "agentscouthq.com",
+      "url": "https://agentscouthq.com/",
+      "dr": 8,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-10-17"
+    },
+    {
+      "name": "tinytools",
+      "domain": "tinytools.tools",
+      "url": "https://tinytools.tools/submit",
+      "dr": 7,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-04-13"
+    },
+    {
+      "name": "Claudekit.ai",
+      "domain": "claudekit.ai",
+      "url": "https://claudekit.ai/submit/",
+      "dr": 6,
+      "semrush_as": 2,
+      "monthly_visits": 149,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-11-29"
+    },
+    {
+      "name": "Offo",
+      "domain": "offo.dev",
+      "url": "https://offo.dev/submit",
+      "dr": 4.9,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-09-15"
+    },
+    {
+      "name": "Compnav",
+      "domain": "compnav.com",
+      "url": "https://www.compnav.com/en/submit",
+      "dr": 4.5,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-06-05"
+    },
+    {
+      "name": "AugmentClaude",
+      "domain": "augmentclaude.com",
+      "url": "https://augmentclaude.com/submit",
+      "dr": 2.9,
+      "semrush_as": 11,
+      "monthly_visits": 12000,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-05-11"
+    },
+    {
+      "name": "ai101.tools",
+      "domain": "ai101.tools",
+      "url": "https://ai101.tools/",
+      "dr": 1.9,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-07-15"
+    },
+    {
+      "name": "AIMarketly",
+      "domain": "aimarketly.com",
+      "url": "https://www.aimarketly.com/",
+      "dr": 1.6,
+      "semrush_as": 9,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-09-04"
+    },
+    {
+      "name": "Weird Web Tools",
+      "domain": "weirdwebtools.com",
+      "url": "https://www.weirdwebtools.com/submit",
+      "dr": 1.3,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-07-03"
+    },
+    {
+      "name": "AIXplore",
+      "domain": "aixplore.in",
+      "url": "https://aixplore.in/submit-tool",
+      "dr": 0.5,
+      "semrush_as": 15,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2025-10-25"
+    },
+    {
+      "name": "AINavNav.com",
+      "domain": "ainavnav.com",
+      "url": "https://ainavnav.com/",
+      "dr": 0,
+      "semrush_as": 2,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "❓ 待核实"
+      ],
+      "free": false,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2026-09-01"
+    },
+    {
+      "name": "Lucky & Bold Course Library",
+      "domain": "luckyandbold.com",
+      "url": "https://luckyandbold.com/course-creators/",
+      "dr": 0,
+      "semrush_as": null,
+      "monthly_visits": null,
+      "reputation": "危险",
+      "reputation_icon": "🔴",
+      "requirements": [
+        "🆓 免费"
+      ],
+      "free": true,
+      "badge_required": false,
+      "email_verification": false,
+      "paid": false,
+      "registered": "2023-03-14"
+    }
+  ]
+}

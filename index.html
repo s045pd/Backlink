@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backlink · 外链目录台账</title>
+<meta name="description" content="206 个外链目录的 DR、月访问量、信誉、提交需求和域名注册时间。Powered by SkillBay.">
+<link rel="icon" href="assets/skillbay-icon.svg" type="image/svg+xml">
+<style>
+  :root{--bg:#f7f8fb;--card:#fff;--text:#16181d;--muted:#667085;--line:#e6e8ee;--brand:#2857e0;--brand-soft:#eaf0ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1180px;margin:0 auto;padding:20px 16px 40px}
+  header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:48px;height:48px;border-radius:12px}
+  h1{font-size:28px;margin:0;letter-spacing:-.01em}
+  .sub{color:var(--muted);font-size:14px;margin:2px 0 0}
+  .sb-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--text);font-weight:600;font-size:14px}
+  .sb-badge img{width:20px;height:20px;border-radius:5px}
+  .sb-badge .muted{color:var(--muted);font-weight:400}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .card .k{color:var(--muted);font-size:13px}
+  .card .v{font-size:22px;font-weight:700;margin-top:2px}
+  .card .d{color:var(--muted);font-size:12px;margin-top:2px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:14px}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  input[type=search]{flex:1 1 240px;min-width:200px;padding:9px 12px;border:1px solid var(--line);border-radius:9px;font-size:14px;background:#fff}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .chips .lbl{color:var(--muted);font-size:13px;margin:0 2px 0 6px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 11px;font-size:13px;cursor:pointer;color:var(--text)}
+  .chip[aria-pressed=true]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+  .count{color:var(--muted);font-size:13px;margin-left:auto}
+  .tablebox{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:auto}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+  th{position:sticky;top:0;background:#fbfbfd;font-weight:600;font-size:13px;color:#344054;cursor:pointer;user-select:none}
+  th .arrow{color:var(--brand);font-size:11px;margin-left:3px}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  td.name{white-space:normal;min-width:190px}
+  td.name .dom{display:block;color:var(--muted);font-size:12px}
+  td.req{white-space:normal;min-width:150px}
+  tbody tr:hover{background:#fafbff}
+  .msg{padding:24px;text-align:center;color:var(--muted)}
+  .msg.err{color:#b42318}
+  .legend{color:var(--muted);font-size:13px;margin:12px 2px}
+  footer{margin-top:22px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  @media (max-width:640px){h1{font-size:24px} th,td{padding:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <img src="assets/skillbay-logo.png" alt="SkillBay logo">
+      <div>
+        <h1>Backlink</h1>
+        <p class="sub">外链目录台账 · DR · 月访问量 · 信誉 · 提交需求 · 注册时间 · 更新 2026-12-24</p>
+      </div>
+    </div>
+    <a class="sb-badge" href="https://skillbay.dev" target="_blank" rel="noopener"><img src="assets/skillbay-icon.svg" alt="">SkillBay <span class="muted">· Agent skills ↗</span></a>
+  </header>
+
+  <section class="cards" id="cards"></section>
+
+  <section class="panel">
+    <div class="controls">
+      <input type="search" id="q" placeholder="搜索目录名或域名 / Search name or domain" autocomplete="off">
+      <div class="chips" id="repChips">
+        <span class="lbl">信誉</span>
+        <button class="chip" data-rep="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-rep="声誉良好" aria-pressed="false">🟢 声誉良好</button>
+        <button class="chip" data-rep="正常" aria-pressed="false">🔵 正常</button>
+        <button class="chip" data-rep="中" aria-pressed="false">🟡 中</button>
+        <button class="chip" data-rep="无数据" aria-pressed="false">⚪ 无数据</button>
+        <button class="chip" data-rep="可疑" aria-pressed="false">🟠 可疑</button>
+        <button class="chip" data-rep="危险" aria-pressed="false">🔴 危险</button>
+      </div>
+      <div class="chips" id="reqChips">
+        <span class="lbl">需求</span>
+        <button class="chip" data-req="free" aria-pressed="false">🆓 免费</button>
+        <button class="chip" data-req="badge_required" aria-pressed="false">🏷️ 需徽标</button>
+        <button class="chip" data-req="email_verification" aria-pressed="false">📧 需邮件验证</button>
+        <button class="chip" data-req="paid" aria-pressed="false">💰 需付费</button>
+      </div>
+      <span class="count" id="count"></span>
+    </div>
+  </section>
+
+  <div class="tablebox">
+    <table id="tbl">
+      <thead><tr>
+        <th data-key="idx" class="num">#</th>
+        <th data-key="name">外链目录 Directory</th>
+        <th data-key="dr" class="num">DR</th>
+        <th data-key="semrush_as" class="num">AS</th>
+        <th data-key="monthly_visits" class="num">月访问量</th>
+        <th data-key="reputation">信誉</th>
+        <th data-key="requirements">提交需求</th>
+        <th data-key="registered">注册时间</th>
+      </tr></thead>
+      <tbody id="body"><tr><td colspan="8" class="msg">加载中… / Loading…</td></tr></tbody>
+    </table>
+  </div>
+
+  <p class="legend">DR = Ahrefs Domain Rating；AS = Semrush Authority Score（与 DR 口径不同，单独列出）。月访问量为台账记录的第三方流量估算，不是搜索量。信誉来自 Semrush 网络图表。— 表示未读取到。</p>
+
+  <footer>
+    <span><a href="https://github.com/s045pd/Backlink" target="_blank" rel="noopener">GitHub: s045pd/Backlink</a> · <a href="data/backlinks.json">JSON</a> · <a href="data/backlinks.csv">CSV</a></span>
+    <span>✨ Powered by <a href="https://skillbay.dev" target="_blank" rel="noopener"><b>SkillBay</b></a></span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var REP_ORDER = {'声誉良好':1,'正常':2,'中':3,'无数据':4,'可疑':5,'危险':6};
+  var all = [], view = [];
+  var state = {q:'', rep:'全部', reqs:{}, key:null, dir:1};
+  var body = document.getElementById('body');
+
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function num(v){return (v===null||v===undefined) ? '—' : Number(v).toLocaleString('en-US');}
+  function dash(v){return (v===null||v===undefined||v==='') ? '—' : esc(v);}
+
+  function card(k,v,d){return '<div class="card"><div class="k">'+k+'</div><div class="v">'+v+'</div>'+(d?'<div class="d">'+d+'</div>':'')+'</div>';}
+  function renderCards(){
+    var c=function(f){return all.filter(function(x){return x[f];}).length;};
+    var r=function(l){return all.filter(function(x){return x.reputation===l;}).length;};
+    var unk=all.filter(function(x){return (x.requirements||[]).some(function(t){return t.indexOf('待核实')>=0;});}).length;
+    document.getElementById('cards').innerHTML =
+      card('目录总数', all.length, '更新 2026-12-24') +
+      card('🟢 声誉良好 / 🔵 正常', r('声誉良好')+' / '+r('正常'), '🟡 中 '+r('中')+' · ⚪ 无数据 '+r('无数据')) +
+      card('🟠 可疑 / 🔴 危险', r('可疑')+' / '+r('危险'), '按信誉筛查参考') +
+      card('🆓 免费', c('free'), '其中需徽标 '+all.filter(function(x){return x.free&&x.badge_required;}).length) +
+      card('🏷️ 需徽标 · 📧 邮件 · 💰 付费', c('badge_required')+' · '+c('email_verification')+' · '+c('paid'), '❓ 待核实 '+unk);
+  }
+
+  function apply(){
+    var q = state.q.trim().toLowerCase();
+    view = all.filter(function(x){
+      if (q && (x.name+' '+x.domain).toLowerCase().indexOf(q)<0) return false;
+      if (state.rep!=='全部' && x.reputation!==state.rep) return false;
+      for (var k in state.reqs){ if (state.reqs[k] && !x[k]) return false; }
+      return true;
+    });
+    if (state.key){
+      var k=state.key, d=state.dir;
+      view.sort(function(a,b){
+        var va, vb;
+        if (k==='reputation'){ va=REP_ORDER[a.reputation]||9; vb=REP_ORDER[b.reputation]||9; }
+        else if (k==='requirements'){ va=(a.requirements||[]).join(' '); vb=(b.requirements||[]).join(' '); }
+        else if (k==='idx'){ va=a._i; vb=b._i; }
+        else { va=a[k]; vb=b[k]; }
+        var na = (va===null||va===undefined||va===''), nb=(vb===null||vb===undefined||vb==='');
+        if (na && nb) return a._i-b._i;
+        if (na) return 1; if (nb) return -1;
+        if (typeof va==='number' && typeof vb==='number') return (va-vb)*d || a._i-b._i;
+        return String(va).localeCompare(String(vb),'zh-CN')*d || a._i-b._i;
+      });
+    }
+    render();
+  }
+
+  function render(){
+    document.getElementById('count').textContent = '显示 '+view.length+' / '+all.length;
+    document.querySelectorAll('th[data-key] .arrow').forEach(function(e){e.remove();});
+    if (state.key){
+      var th=document.querySelector('th[data-key="'+state.key+'"]');
+      if (th){ var s=document.createElement('span'); s.className='arrow'; s.textContent=state.dir>0?'▲':'▼'; th.appendChild(s); }
+    }
+    if (!view.length){ body.innerHTML='<tr><td colspan="8" class="msg">没有符合条件的目录 / No matching directories</td></tr>'; return; }
+    body.innerHTML = view.map(function(x,i){
+      var url = /^https?:\/\//i.test(x.url) ? x.url : 'https://'+x.domain;
+      return '<tr>'+
+        '<td class="num">'+(i+1)+'</td>'+
+        '<td class="name"><a href="'+esc(url)+'" target="_blank" rel="noopener nofollow">'+esc(x.name)+'</a><span class="dom">'+esc(x.domain)+'</span></td>'+
+        '<td class="num">'+dash(x.dr)+'</td>'+
+        '<td class="num">'+dash(x.semrush_as)+'</td>'+
+        '<td class="num">'+num(x.monthly_visits)+'</td>'+
+        '<td>'+esc(x.reputation_icon)+' '+esc(x.reputation)+'</td>'+
+        '<td class="req">'+esc((x.requirements||[]).join(' '))+'</td>'+
+        '<td>'+dash(x.registered)+'</td>'+
+      '</tr>';
+    }).join('');
+  }
+
+  document.getElementById('q').addEventListener('input', function(e){ state.q=e.target.value; apply(); });
+  document.getElementById('repChips').addEventListener('click', function(e){
+    var b=e.target.closest('button[data-rep]'); if(!b) return;
+    state.rep=b.dataset.rep;
+    this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed', x===b?'true':'false');});
+    apply();
+  });
+  document.getElementById('reqChips').addEventListener('click', function(e){
+    var b=e.target.closest('button[data-req]'); if(!b) return;
+    var k=b.dataset.req; state.reqs[k]=!state.reqs[k];
+    b.setAttribute('aria-pressed', state.reqs[k]?'true':'false');
+    apply();
+  });
+  document.querySelectorAll('th[data-key]').forEach(function(th){
+    th.addEventListener('click', function(){
+      var k=th.dataset.key;
+      if (state.key===k) state.dir=-state.dir;
+      else { state.key=k; state.dir = (k==='dr'||k==='semrush_as'||k==='monthly_visits') ? -1 : 1; }
+      apply();
+    });
+  });
+
+  fetch('./data/backlinks.json', {cache:'no-cache'})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+    .then(function(d){
+      all = (d.directories||[]).map(function(x,i){ x._i=i; return x; });
+      if (!all.length) throw new Error('empty dataset');
+      renderCards(); apply();
+    })
+    .catch(function(err){
+      body.innerHTML='<tr><td colspan="8" class="msg err">数据加载失败 / Failed to load data ('+esc(err.message)+')。<br>可直接打开 <a href="data/backlinks.json">data/backlinks.json</a> 或 <a href="data/backlinks.csv">data/backlinks.csv</a>。</td></tr>';
+    });
+})();
+</script>
+</body>
+</html>
