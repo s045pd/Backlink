@@ -280,3 +280,4 @@
 ---
 
 <p align="center">✨ Powered by <a href="https://skillbay.dev"><b>SkillBay</b></a> · <a href="https://skillbay.dev">skillbay.dev</a></p>
+- [RankInPublic](https://rankinpublic.xyz/agents) — DR 55 startup & SaaS launch directory with free submissions, zero-auth Agent API (`POST /api/agent/submit`), and remote MCP server (`/api/mcp`).
